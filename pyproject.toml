@@ -1,0 +1,13 @@
+[project]
+name = "orca-governance-lab"
+version = "0.1.0"
+description = "Human-governed AI engineering infrastructure for reproducible verification and multi-agent coordination"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Junhee Choi" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/fixitneo/orca-governance-lab"
+Portfolio = "https://for-jun.com"

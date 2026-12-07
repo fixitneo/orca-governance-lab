@@ -1,0 +1,9 @@
+{
+  "subject": {
+    "action": "noop",
+    "id": "demo-subject"
+  },
+  "sha256": "e9acc8e3d4d633d8bdf10501970444605fb14b3335f5b0ca033021727b8faed7",
+  "canonical_json": "{\"action\":\"noop\",\"id\":\"demo-subject\"}",
+  "note": "Recompute with pin_revision. This file is a regression vector, not a performance claim."
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/fixitneo/orca-governance-lab/schemas/session-handoff.schema.json",
+  "title": "SessionHandoff",
+  "description": "Minimum public handoff record. Do not put private transcripts, credentials, or local paths in these fields. This schema is a contract for new records. It does not mean historical private sessions were exported.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "handoff_id",
+    "subject_id",
+    "revision",
+    "from_actor",
+    "to_actor",
+    "state",
+    "open_blockers",
+    "evidence_refs"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "handoff_id": { "type": "string" },
+    "subject_id": { "type": "string" },
+    "revision": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "from_actor": { "type": "string" },
+    "to_actor": { "type": "string" },
+    "state": { "type": "string" },
+    "open_blockers": { "type": "array", "items": { "type": "string" } },
+    "evidence_refs": {
+      "type": "array",
+      "items": { "type": "string", "description": "Receipt content hash or evidence name. Not a private file path." }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "audited_on": "2026-12-07",
+  "statuses": {
+    "VERIFIED": "Re-executed in this publication session.",
+    "REPORTED": "Read from an existing note or a public API response. Not re-executed here.",
+    "NOT_RUN": "The source note says the job did not run, or this publication refused to treat it as done.",
+    "INSUFFICIENT_EVIDENCE": "The topic was in scope and the supporting record was not available."
+  },
+  "items": [
+    {
+      "id": "E-REF-TESTS",
+      "status": "VERIFIED",
+      "claim": "The public reference suite passed: 14 unittest methods, and examples/evidence_gate_demo.py exited 0.",
+      "source": "This repository, 2026-12-07 local run before publication."
+    },
+    {
+      "id": "E-REF-PIN",
+      "status": "VERIFIED",
+      "claim": "Canonical pin of the demo subject is e9acc8e3d4d633d8bdf10501970444605fb14b3335f5b0ca033021727b8faed7.",
+      "source": "benchmarks/vectors.json and tests/test_reference_model.py."
+    },
+    {
+      "id": "E-GH-CREATED",
+      "status": "VERIFIED",
+      "claim": "GitHub user fixitneo was created at 2026-09-28T10:24:08Z. Public repository count at audit time was 3, before orca-governance-lab.",
+      "source": "gh api users/fixitneo on 2026-12-07."
+    },
+    {
+      "id": "E-GH-PRS",
+      "status": "VERIFIED",
+      "claim": "A merged-PR search for author fixitneo returned 26 pull requests, all in fixitneo-owned repositories. External merged count in that result was 0. streetwriters/notesnook pull request 10655 was open and unmerged.",
+      "source": "gh search prs and gh pr view on 2026-12-07."
+    },
+    {
+      "id": "E-GH-PUBLIC",
+      "status": "VERIFIED",
+      "claim": "ReadEat is public AGPL-3.0, isFork false, 0 stars. notesnook is a public GPL-3.0 fork of streetwriters/notesnook, 0 stars. personal_env_for_Yang is public, 0 stars, and its root listing has no LICENSE file.",
+      "source": "gh repo view and gh api contents on 2026-12-07."
+    },
+    {
+      "id": "E-TERMS",
+      "status": "VERIFIED",
+      "claim": "Claude for Open Source Terms section 2.3 requires a GitHub account at least two years old, and section 2 requires that condition in addition to section 2.1 or 2.2.",
+      "source": "https://www.anthropic.com/claude-for-oss-terms fetched 2026-12-07."
+    },
+    {
+      "id": "E-G08",
+      "status": "NOT_RUN",
+      "claim": "Independent audit job G08-reaudit-r3 was refused by the broker. admitted was false. The checkpoint says the audit is deferred and not run, and that not-run rows must not be marked pass.",
+      "source": "Private checkpoint and receipt summary read 2026-12-07. Job not re-executed. Private files not published."
+    },
+    {
+      "id": "E-TESTS-173",
+      "status": "REPORTED",
+      "claim": "A 2026-12-06 checkpoint records 173 passed tests in the private development tree and 31 passed in a gateway slice, plus a 200-row scenario file that is not a pass list.",
+      "source": "Private checkpoint. Not re-executed. The figure 162 was not in that checkpoint and is not used."
+    },
+    {
+      "id": "E-HYSTERESIS",
+      "status": "REPORTED",
+      "claim": "A read-only broker note said CPU and RAM were published as unavailable under hysteresis while a fresh sample was above the reserve, and said not to lower the reserve.",
+      "source": "Private diagnosis note. Not re-executed."
+    },
+    {
+      "id": "E-LOCAL-AGENT",
+      "status": "REPORTED",
+      "claim": "A 2026-12-07 local-agent receipt recorded a refusal, stale CPU and RAM observations, and incomplete quota demand, with no reservation written.",
+      "source": "Private receipt summary. Not re-executed."
+    },
+    {
+      "id": "E-BENCH",
+      "status": "REPORTED",
+      "claim": "A 2026-12-06 bench note says isolated-mode Python 3.14 dropped the working directory from the import path. After a harness change, recorded coding scores were 0.8, 0.6, and 0.0, and the 0.0 model often had no tool events.",
+      "source": "Private bench diagnosis. Not re-executed."
+    },
+    {
+      "id": "E-GATEWAY",
+      "status": "REPORTED",
+      "claim": "A gateway handoff calls HTTP tests an integration check for thread-local SQLite and says native end-to-end was not tested. A defect note records one flaky lock test and says ready is not a worker id.",
+      "source": "Private handoff and defect register. Not re-executed."
+    },
+    {
+      "id": "E-DEVCONTROL",
+      "status": "REPORTED",
+      "claim": "A 2026-11-23 self-test note describes separate timeout handling, exit code 3 for missing git and for secret-shaped output, and a rule that zero checks are not a pass.",
+      "source": "Private self-test note. Not re-executed."
+    },
+    {
+      "id": "E-DIAGOGE",
+      "status": "REPORTED",
+      "claim": "A 2026-12-06 checkpoint says site release was blocked, and an occupancy note says the coordinator process was not running and the dev session did not mutate a production GPU lease.",
+      "source": "Private notes. Visual regression was not re-run."
+    },
+    {
+      "id": "E-BACKUP",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "claim": "A private task backup-and-restore workstream is indexed. Hash-manifest and recovery-rehearsal behavior was not checked.",
+      "source": "Private document index only."
+    },
+    {
+      "id": "E-WORKFLOWY",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "claim": "A private exporter repository exists. Zero-byte archive behavior was not reproduced.",
+      "source": "Repository visibility only."
+    },
+    {
+      "id": "E-APP",
+      "status": "NOT_RUN",
+      "claim": "No Claude for Open Source application was submitted.",
+      "source": "This publication. The form was not opened under an authenticated session."
+    }
+  ]
+}

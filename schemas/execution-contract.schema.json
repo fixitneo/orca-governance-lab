@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/fixitneo/orca-governance-lab/schemas/execution-contract.schema.json",
+  "title": "ExecutionContract",
+  "description": "The subject bytes that are pinned before admission. Changing any field changes the revision.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["id", "action"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "action": { "type": "string", "minLength": 1 }
+  }
+}
