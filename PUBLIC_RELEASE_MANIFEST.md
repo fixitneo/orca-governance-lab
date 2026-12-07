@@ -28,4 +28,8 @@ History: new. Private history is not included.
 
 Case-study numbers from private notes are summaries marked `REPORTED` or `NOT_RUN`. They are not artifacts of this release's CI run. The release's own test claim is the public suite only.
 
-Commit and release URLs are filled in [PUBLICATION_RECEIPT.md](PUBLICATION_RECEIPT.md) after the push.
+Published commit: `881ee119ae637cc93c30098a066488de38a3524b`.
+
+Release: https://github.com/fixitneo/orca-governance-lab/releases/tag/v0.1.0
+
+The receipt commit that records those URLs is later than the tag. See [PUBLICATION_RECEIPT.md](PUBLICATION_RECEIPT.md).
