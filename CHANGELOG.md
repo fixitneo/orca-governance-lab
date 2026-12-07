@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added `research/` proposal, experiment protocol, grant survey, and unsent application drafts. No empirical study was run. v0.1.0 code and tag are unchanged.
+
 ## 0.1.0 — 2026-12-07
 
 First public release of the reference gate.

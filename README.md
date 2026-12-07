@@ -66,6 +66,8 @@ On 2026-12-07 the GitHub account `fixitneo` was 70 days old. The [Claude for Ope
 
 - [ARCHITECTURE.md](ARCHITECTURE.md)
 - [SIX_MONTH_OSS_ROADMAP.md](SIX_MONTH_OSS_ROADMAP.md)
+- [research/RESEARCH_PROPOSAL.md](research/RESEARCH_PROPOSAL.md) — planned study; no empirical results yet
+- [research/AI_RESOURCE_ACQUISITION.md](research/AI_RESOURCE_ACQUISITION.md) — grant survey; applications in that file are unsent
 - [CONTRIBUTING.md](CONTRIBUTING.md)
 - [SECURITY.md](SECURITY.md)
 - [docs/LIMITATIONS.md](docs/LIMITATIONS.md)
